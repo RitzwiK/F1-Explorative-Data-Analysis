@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 225" fill="none">
+<rect width="400" height="225" fill="#0B0D14"/>
+<rect width="400" height="225" fill="#6EFF3B" opacity="0.08"/>
+<g opacity="0.1" stroke="#6EFF3B" stroke-width="1">
+<line x1="0" y1="56" x2="400" y2="56"/><line x1="0" y1="112" x2="400" y2="112"/><line x1="0" y1="168" x2="400" y2="168"/>
+<line x1="100" y1="0" x2="100" y2="225"/><line x1="200" y1="0" x2="200" y2="225"/><line x1="300" y1="0" x2="300" y2="225"/></g>
+<text x="200" y="105" font-size="56" fill="#6EFF3B" text-anchor="middle" opacity="0.85">∿</text>
+<text x="200" y="150" font-family="monospace" font-size="13" letter-spacing="4" fill="#fff" text-anchor="middle" opacity="0.6">TELEMETRY</text>
+</svg>

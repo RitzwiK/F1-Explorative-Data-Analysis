@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 225" fill="none">
+<rect width="300" height="225" fill="#0B0D14"/>
+<rect width="300" height="225" fill="#00E700" opacity="0.12"/>
+<circle cx="150" cy="92" r="46" fill="none" stroke="#00E700" stroke-width="2.5" opacity="0.7"/>
+<text x="150" y="108" font-family="'Arial Black',sans-serif" font-weight="900" font-size="44" fill="#00E700" text-anchor="middle">ZG</text>
+<text x="150" y="170" font-family="monospace" font-size="11" letter-spacing="2" fill="#AEB4C9" text-anchor="middle">CHINESE</text>
+<rect x="120" y="185" width="60" height="3" fill="#00E700"/>
+</svg>
